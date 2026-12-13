@@ -1,14 +1,6 @@
-# Terraform state & local files
-*.tfstate
-*.tfstate.*
 .terraform/
-crash.log
-crash.*.log
-override.tf
-override.tf.json
-*_override.tf
-*_override.tf.json
-
-# Private SSH keys
+.terraform.lock.hcl
 terraform-key-ec2
-*.pem
+terraform.tfstate.backup
+terraform.tfstate
+
